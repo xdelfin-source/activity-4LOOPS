@@ -89,7 +89,7 @@ public class LoopsLab {
                     }
                     System.out.println("");
                     break;
-                    
+   //activity 5                 
                 case 5:
                     System.out.println(" Reverse Digits of a Number");
                     System.out.println("Enter an integer to reverse its digits: ");
@@ -116,4 +116,5 @@ public class LoopsLab {
         scanner.close();
     }
 }
+
 
